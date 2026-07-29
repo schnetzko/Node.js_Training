@@ -14,4 +14,5 @@ Read [Setup Dev Environment](SETUP_DEV_ENVIRONMENT.md) for instructions.
 ## Example
 ```console
 $ node multithreading.js
+$ npx tsx multithreading.ts
 ```
