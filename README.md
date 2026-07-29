@@ -1,9 +1,15 @@
-# Node.js_Training
+# Node.js_Training (JavaScript, TypeScript)
 
 ## Test Environment
 - Ubuntu 24 LTS
-- Node.js v18.19.1 ("sudo apt install nodejs")
-- JS Engine 10.2.154.26-node.28 ("node -p "process.versions.v8"")
+- JavaScript / TypeScript
+    - nvm - Node Version Manager
+        - Node.js 24 LTS
+        - npm - Node Package Manager
+        - npx - CLI for Node Package Manager
+        - tsx - TypeScript execution tool (npm package)
+
+Read [Setup Dev Environment](SETUP_DEV_ENVIRONMENT.md) for instructions.
 
 ## Example
 ```console
