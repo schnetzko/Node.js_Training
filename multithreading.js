@@ -1,7 +1,6 @@
 const { Worker, isMainThread, parentPort, workerData } = require('node:worker_threads');
 
 if (isMainThread) {
-  // --- MAIN THREAD ---
   console.log('Main thread: Starting a background worker...');
 
   // Spawn a new worker thread executing this same file
@@ -27,7 +26,6 @@ if (isMainThread) {
   console.log('Main thread: I am free to execute other code while the worker runs!');
 
 } else {
-  // --- WORKER THREAD ---
   console.log(`Worker thread: Received data: ${workerData.num}. Starting heavy calculation...`);
 
   // Simulate a CPU-heavy task (Fibonacci calculation)
